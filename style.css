@@ -1,0 +1,24 @@
+/*
+Theme Name: Powder Child
+Theme URI: https://example.com/powder-child
+Description: Child theme for the Powder parent theme.
+Author: Your Name
+Author URI: https://example.com
+Template: powder
+Version: 1.0.0
+Text Domain: powder-child
+*/
+
+/*
+ * Child theme customizations.
+ * Add your CSS below this section.
+ */
+
+:root {
+	--powder-child-accent: #2f6f6a;
+}
+
+a:hover,
+a:focus {
+	color: var(--powder-child-accent);
+}
